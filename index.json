@@ -1,0 +1,79 @@
+{
+ "sons": [
+  {
+   "mode": 1,
+   "name": "Rythme Saute 1",
+   "url": "mode1/01_Rythme_Saute_1.mp3"
+  },
+  {
+   "mode": 1,
+   "name": "Rythme Saute 2",
+   "url": "mode1/02_Rythme_Saute_2.mp3"
+  },
+  {
+   "mode": 1,
+   "name": "Rythme Saute 3",
+   "url": "mode1/03_Rythme_Saute_3.mp3"
+  },
+  {
+   "mode": 1,
+   "name": "Rythme Saute 4",
+   "url": "mode1/04_Rythme_Saute_4.mp3"
+  },
+  {
+   "mode": 1,
+   "name": "Rythme Saute 5",
+   "url": "mode1/05_Rythme_Saute_5.mp3"
+  },
+  {
+   "mode": 2,
+   "name": "Claps Appel Reponse 1",
+   "url": "mode2/01_Claps_Appel_Reponse_1.mp3"
+  },
+  {
+   "mode": 2,
+   "name": "Claps Appel Reponse 2",
+   "url": "mode2/02_Claps_Appel_Reponse_2.mp3"
+  },
+  {
+   "mode": 2,
+   "name": "Claps Vite 3",
+   "url": "mode2/03_Claps_Vite_3.mp3"
+  },
+  {
+   "mode": 2,
+   "name": "Claps Doux 4",
+   "url": "mode2/04_Claps_Doux_4.mp3"
+  },
+  {
+   "mode": 2,
+   "name": "Claps Rapide 5",
+   "url": "mode2/05_Claps_Rapide_5.mp3"
+  },
+  {
+   "mode": 3,
+   "name": "Berceuse Lune 1",
+   "url": "mode3/01_Berceuse_Lune_1.mp3"
+  },
+  {
+   "mode": 3,
+   "name": "Berceuse Baobab 2",
+   "url": "mode3/02_Berceuse_Baobab_2.mp3"
+  },
+  {
+   "mode": 3,
+   "name": "Comptine Soleil 3",
+   "url": "mode3/03_Comptine_Soleil_3.mp3"
+  },
+  {
+   "mode": 3,
+   "name": "Comptine Papillon 4",
+   "url": "mode3/04_Comptine_Papillon_4.mp3"
+  },
+  {
+   "mode": 3,
+   "name": "Berceuse Etoiles 5",
+   "url": "mode3/05_Berceuse_Etoiles_5.mp3"
+  }
+ ]
+}
